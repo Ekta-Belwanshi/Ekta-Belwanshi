@@ -1,16 +1,69 @@
-## Hi there 👋
+# Hi 👋, I'm Ekta Belwanshi
 
-<!--
-**Ekta-Belwanshi/Ekta-Belwanshi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Computer Science Engineering Student | AI & Machine Learning Enthusiast
 
-Here are some ideas to get you started:
+I am a B.Tech Computer Science Engineering student passionate about Artificial Intelligence, Machine Learning, Data Science, and Software Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I am strengthening my skills in:
+- 🤖 Machine Learning & Deep Learning
+- 🧠 Computer Vision & NLP
+- 💻 Data Structures & Algorithms
+- 🌐 Full Stack Development
+- 📊 Data Analytics
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+- C
+- C++
+- Java
+- Python
+- SQL
+- HTML
+- CSS
+- JavaScript (Basic)
+
+### AI / ML
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Natural Language Processing (NLP)
+- Transfer Learning
+
+### Libraries
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+
+### Databases
+- MySQL
+- PostgreSQL
+- MongoDB
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Power BI
+
+---
+
+## 📚 Currently Learning
+
+- Backend Development (FastAPI)
+- Advanced Machine Learning
+- Data Structures & Algorithms
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/ekta-belwanshi-812b1236b
+- GitHub: https://github.com/Ekta-Belwanshi
+
+---
+
+⭐ I believe in continuous learning and building projects that solve real-world problems.
