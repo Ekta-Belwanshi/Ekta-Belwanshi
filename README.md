@@ -1,4 +1,4 @@
-# Hey, I'm Ekta Belwanshi 👋
+# Hey, I'm Ekta ✨
 
 ### Computer Science Undergraduate | AI/ML & Data Science Enthusiast
 
